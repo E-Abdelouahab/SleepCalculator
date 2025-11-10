@@ -1,0 +1,83 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sleep Calculator",
+  "sleepNowAction": "I'm going to bed now",
+  "sleepNowDescription": "Find the best wake-up times starting now.",
+  "wakeAtAction": "I want to wake up at...",
+  "wakeAtDescription": "Choose a wake-up time to get bed suggestions.",
+  "napAction": "Need a nap?",
+  "napDescription": "Discover optimal nap durations.",
+  "history": "History",
+  "statistics": "Statistics",
+  "settings": "Settings",
+  "education": "Sleep Academy",
+  "recommendedTimes": "Recommended times",
+  "createAlarm": "Create alarm",
+  "totalSleep": "Total sleep",
+  "recalculate": "Recalculate",
+  "noHistory": "No sleep sessions yet. Start tracking tonight.",
+  "quality": "Quality",
+  "notes": "Notes",
+  "streak": "Streak",
+  "days": "days",
+  "powerNap": "Power Nap",
+  "fullCycle": "Full Cycle",
+  "napTimer": "Nap Timer",
+  "bedtimeReminder": "Bedtime reminder",
+  "wakeUp": "Wake up",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "sleepLatency": "Time to fall asleep",
+  "sleepCycle": "Sleep cycle length",
+  "timeFormat": "Time format",
+  "format12h": "12-hour",
+  "format24h": "24-hour",
+  "language": "Language",
+  "languageEnglish": "English",
+  "languageFrench": "French",
+  "save": "Save",
+  "cancel": "Cancel",
+  "calculator": "Calculator",
+  "napCalculator": "Nap Calculator",
+  "selectTime": "Select time",
+  "referenceTime": "Reference time",
+  "optimalChoice": "Optimal choice",
+  "wakeWindow": "Smart wake window",
+  "bedtimeTipsTitle": "Sleep better every day",
+  "bedtimeTipsDescription": "Explore tips, myths, and facts about healthy sleep.",
+  "goodMorning": "Good morning",
+  "goodEvening": "Good evening",
+  "goodAfternoon": "Good afternoon",
+  "alarmScheduled": "Alarm set for {time}.",
+  "@alarmScheduled": {
+    "description": "Snackbar message shown when a wake alarm is scheduled.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "7:30 AM"
+      }
+    }
+  },
+  "bedtimeReminderScheduled": "Bedtime reminder scheduled for {time}.",
+  "@bedtimeReminderScheduled": {
+    "description": "Snackbar message shown when a bedtime reminder is scheduled.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "10:15 PM"
+      }
+    }
+  },
+  "notificationSchedulingFailed": "We couldn't schedule the notification. Check your permissions and try again.",
+  "@notificationSchedulingFailed": {
+    "description": "Snackbar message shown when scheduling a notification fails."
+  },
+  "hours": "{count, plural, =0 {0 hours} =1 {1 hour} other {{count} hours}}",
+  "minutes": "{count, plural, =0 {0 minutes} =1 {1 minute} other {{count} minutes}}",
+  "remaining": "Remaining",
+  "bedtime": "Bedtime",
+  "wakeTime": "Wake time"
+}
+

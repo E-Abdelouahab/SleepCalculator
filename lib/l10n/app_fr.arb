@@ -1,0 +1,83 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Calculateur de sommeil",
+  "sleepNowAction": "Je vais dormir maintenant",
+  "sleepNowDescription": "Découvrez les meilleurs horaires de réveil dès maintenant.",
+  "wakeAtAction": "Je veux me réveiller à...",
+  "wakeAtDescription": "Choisissez une heure de réveil pour obtenir des conseils de coucher.",
+  "napAction": "Besoin d'une sieste ?",
+  "napDescription": "Découvrez les durées de sieste optimales.",
+  "history": "Historique",
+  "statistics": "Statistiques",
+  "settings": "Paramètres",
+  "education": "Académie du sommeil",
+  "recommendedTimes": "Heures recommandées",
+  "createAlarm": "Créer une alarme",
+  "totalSleep": "Sommeil total",
+  "recalculate": "Recalculer",
+  "noHistory": "Pas encore de sessions de sommeil. Commencez le suivi dès ce soir.",
+  "quality": "Qualité",
+  "notes": "Notes",
+  "streak": "Série",
+  "days": "jours",
+  "powerNap": "Sieste éclair",
+  "fullCycle": "Cycle complet",
+  "napTimer": "Timer de sieste",
+  "bedtimeReminder": "Rappel de coucher",
+  "wakeUp": "Réveil",
+  "theme": "Thème",
+  "themeSystem": "Système",
+  "themeLight": "Clair",
+  "themeDark": "Sombre",
+  "sleepLatency": "Temps d'endormissement",
+  "sleepCycle": "Durée d'un cycle",
+  "timeFormat": "Format horaire",
+  "format12h": "12 heures",
+  "format24h": "24 heures",
+  "language": "Langue",
+  "languageEnglish": "Anglais",
+  "languageFrench": "Français",
+  "save": "Enregistrer",
+  "cancel": "Annuler",
+  "calculator": "Calculateur",
+  "napCalculator": "Calculateur de sieste",
+  "selectTime": "Sélectionner l'heure",
+  "referenceTime": "Heure de référence",
+  "optimalChoice": "Option optimale",
+  "wakeWindow": "Fenêtre de réveil intelligent",
+  "bedtimeTipsTitle": "Mieux dormir chaque jour",
+  "bedtimeTipsDescription": "Découvrez conseils, mythes et faits sur un sommeil sain.",
+  "goodMorning": "Bonjour",
+  "goodEvening": "Bonsoir",
+  "goodAfternoon": "Bon après-midi",
+  "alarmScheduled": "Alarme programmée pour {time}.",
+  "@alarmScheduled": {
+    "description": "Message affiché lorsqu'une alarme de réveil est créée.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "7:30"
+      }
+    }
+  },
+  "bedtimeReminderScheduled": "Rappel de coucher prévu pour {time}.",
+  "@bedtimeReminderScheduled": {
+    "description": "Message affiché lorsqu'un rappel de coucher est programmé.",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "example": "22:15"
+      }
+    }
+  },
+  "notificationSchedulingFailed": "Impossible de programmer la notification. Vérifiez vos autorisations puis réessayez.",
+  "@notificationSchedulingFailed": {
+    "description": "Message affiché quand la planification d'une notification échoue."
+  },
+  "hours": "{count, plural, =0 {0 heure} =1 {1 heure} other {{count} heures}}",
+  "minutes": "{count, plural, =0 {0 minute} =1 {1 minute} other {{count} minutes}}",
+  "remaining": "Restant",
+  "bedtime": "Heure du coucher",
+  "wakeTime": "Heure de réveil"
+}
+
